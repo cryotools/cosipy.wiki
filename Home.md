@@ -1,2 +1,2 @@
 Welcome to the cosipy wiki!
-==TEST==
+[[List of output variables]]
