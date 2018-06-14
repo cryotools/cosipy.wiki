@@ -1,0 +1,23 @@
+|short name|
+|---|
+|ALB|
+|B|
+|CONDEN|
+|DEPO|
+|EVAPORATION|
+|H|
+|IMB|
+|LE|
+|LWin|
+|LWout
+|MB||
+|MELT|
+|MB|
+|NL|
+|Q|
+|RF|
+|SM|
+|SMB|
+|SNOWHEIGT|
+|SUBLIMATION|
+|TS|
