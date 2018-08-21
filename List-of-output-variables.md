@@ -1,6 +1,6 @@
 |short name|
 |---|
-|ALB|
+|ALBEDO|
 |B|
 |CONDEN|
 |DEPO|
