@@ -2,12 +2,12 @@
 * xtimes
 * HGT
 * T2
-* RH2
-* G
-* LWin
+* Q2
+* SWDOWN
+* LWDNB
 * PSFC
-* SNOWHEIGHT
-* SWE
+* SNOWH
+* SNOW
 * SNOWC
 * LU_INDEX
 * TSK
