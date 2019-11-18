@@ -5,7 +5,7 @@
 * RH2
 * G
 * LWin
-* PRES
+* PSFC
 * SNOWHEIGHT
 * SWE
 * SNOWC
